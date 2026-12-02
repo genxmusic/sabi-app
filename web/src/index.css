@@ -28,6 +28,8 @@ button,input,select,textarea{font:inherit;font-size:16px}button{cursor:pointer}
 .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .chip{min-height:40px;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:600}
+.tabgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:640px;margin-bottom:6px}
+.tabgrid .chip{width:100%;border-radius:14px;min-height:44px;padding:6px 8px;text-align:center;line-height:1.2}
 .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
 .svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px}

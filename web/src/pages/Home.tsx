@@ -45,7 +45,7 @@ export default function Home() {
 
       <section className="band" id="services"><div className="wrap">
         <div className="head"><div><h2>Our services</h2><p className="note">Every job is different, so every quote is made for you. Pick one or more services and tell us about your business.</p></div>
-          <div className="chips">{(['all', ...Object.keys(CATEGORIES)] as (Category | 'all')[]).map(k => (
+          <div className="tabgrid">{(['all', ...Object.keys(CATEGORIES)] as (Category | 'all')[]).map(k => (
             <button key={k} className="chip" aria-pressed={filter === k} onClick={() => setFilter(k)}>{k === 'all' ? 'All' : CATEGORIES[k]}</button>))}</div>
         </div>
         {!services.length ? <p className="muted">Loading services…</p> : <div className="grid">{shown.map(s => <ServiceCard key={s.id} s={s} />)}</div>}

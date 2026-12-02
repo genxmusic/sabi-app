@@ -43,9 +43,9 @@ export type QA = { q: string; a: string }
 export type Intake = { services: { id: string; name: string; answers: QA[] }[]; when?: string; description?: string; followups?: QA[]; ai?: boolean }
 
 export const CATEGORIES: Record<Category, string> = {
-  digital: 'Digital basics', ai: 'AI on WhatsApp', security: 'Security',
-  support: 'Support plans', training: 'Training', projects: 'Data and projects',
-  apps: 'Apps and websites', domains: 'Domain, email and hosting',
+  digital: 'Digital basics', ai: 'AI on WhatsApp', support: 'Support plans',
+  security: 'Security', training: 'Training', apps: 'Apps and websites',
+  domains: 'Domains and email', projects: 'Data and projects',
 }
 export const STATUS: Record<OrderStatus, string> = {
   quote_requested: 'Preparing your quote', quote_sent: 'Quote ready', quote_declined: 'Quote declined', payment_submitted: 'Checking payment', paid: 'Paid',
