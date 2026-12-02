@@ -10,6 +10,7 @@ const ICON: Record<Category, string> = {
   support: 'M17 7a10 10 0 1 1 0 20a10 10 0 1 1 0-20z M17 11v6l4 3',
   training: 'M4 12 17 6l13 6-13 6z M10 16v6c4 3 10 3 14 0v-6',
   projects: 'M7 26V16M14 26V10M21 26V18M28 26V7',
+  domains: 'M17 5a12 12 0 1 1 0 24a12 12 0 1 1 0-24z M5 17h24 M17 5c-6 7-6 17 0 24 M17 5c6 7 6 17 0 24',
 }
 
 function ServiceCard({ s }: { s: Service }) {
