@@ -23,7 +23,7 @@ export type Service = {
   intake_questions: Question[]
 }
 export type Question = { id: string; label: string; type: 'text' | 'long' | 'number' | 'select' | 'multi' | 'yesno'; options?: string[]; required?: boolean; help?: string }
-export type Category = 'digital' | 'ai' | 'security' | 'support' | 'training' | 'projects' | 'domains'
+export type Category = 'digital' | 'ai' | 'security' | 'support' | 'training' | 'projects' | 'apps' | 'domains'
 export type Profile = {
   id: string; full_name: string | null; business: string | null; email: string | null
   phone: string | null; location: string | null; role: 'customer' | 'staff' | 'admin'; created_at: string
@@ -45,7 +45,7 @@ export type Intake = { services: { id: string; name: string; answers: QA[] }[]; 
 export const CATEGORIES: Record<Category, string> = {
   digital: 'Digital basics', ai: 'AI on WhatsApp', security: 'Security',
   support: 'Support plans', training: 'Training', projects: 'Data and projects',
-  domains: 'Domain, email and hosting',
+  apps: 'Apps and websites', domains: 'Domain, email and hosting',
 }
 export const STATUS: Record<OrderStatus, string> = {
   quote_requested: 'Preparing your quote', quote_sent: 'Quote ready', quote_declined: 'Quote declined', payment_submitted: 'Checking payment', paid: 'Paid',
